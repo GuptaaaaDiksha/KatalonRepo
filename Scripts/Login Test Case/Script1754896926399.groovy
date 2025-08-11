@@ -29,5 +29,3 @@ WebUI.doubleClick(findTestObject('Object Repository/Page_CURA Healthcare Service
 
 WebUI.click(findTestObject('Object Repository/Page_CURA Healthcare Service/input_Demo account_form-control'))
 
-WebUI.rightClick(findTestObject('Object Repository/Page_CURA Healthcare Service/input_Demo account_form-control'))
-
